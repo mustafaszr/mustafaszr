@@ -10,7 +10,7 @@
 - 🔍 I enjoy solving complex problems, optimizing SQL queries, and building solid APIs
 - 📚 I write technical content and share insights on [Medium](https://medium.com/@mustafa.szr)
 - 🌍 Open to collaboration on backend-heavy projects and scalable architectures
-- 📬 You can reach me at [mustafa.szr@gmail.com](mailto:mustafa.szr@gmail.com)
+- 📬 You can reach me at [mustafasozer.dev@gmail.com](mailto:mustafasozer.dev@gmail.com)
 
 ## Who am I?
 
