@@ -22,11 +22,15 @@ Continuous improvement, clean code, and practical problem-solving are at the hea
 
 ## Some stats stuff
 
+## GitHub Stats
+
 <p align="center">
-  <a href="https://github.com/mustafaszr">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=mustafaszr&show_icons=true&include_all_commits=true&count_private=true" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mustafaszr&layout=compact&langs_count=8" />
-  </a>
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=mustafaszr&show_icons=true&theme=tokyonight&hide_border=true&show=contributions&number_format=long&rank_icon=github" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mustafaszr&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=mustafaszr&theme=tokyonight&hide_border=true" />
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
